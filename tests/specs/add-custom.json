@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Add Custom Ticker",
+    "steps": [
+      {
+        "expect": [
+          {
+            "method": "sendMessage",
+            "payload": {
+              "text": "Prompt for manual ticker entry with validation"
+            }
+          }
+        ],
+        "send": {
+          "callback": "add_custom"
+        }
+      }
+    ]
+  }
+]
